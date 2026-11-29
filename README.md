@@ -1,5 +1,13 @@
 # Blog
 
+## Facts
+
+### Saudia Arabia
+
+Iran is it's archenemy.
+
+The monarchy is aligned with Sunnis, who's clerics keep them in power. Shia muslims are the minority and viewed as heretics sympathetic to Iran, therefore untrusted.
+
 ## Quotes
 
 Practiced open defecation
