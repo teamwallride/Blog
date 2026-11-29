@@ -2,6 +2,10 @@
 
 ## Facts
 
+### CIA 
+
+David Petraeus was a 4 star general and former CIA Director, he was hired by a private equity firm called KKKR & Company for his expertise in international markets, he and a colleague were interested in investments in Riyadh.
+
 ### Saudia Arabia
 
 Iran is it's archenemy.
